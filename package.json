@@ -15,6 +15,7 @@
     "test:quotation-persistence": "tsx src/scripts/stage7QuotationSmokeTest.ts",
     "test:stage9": "tsx src/scripts/stage9AdminSmokeTest.ts",
     "test:catalogue": "tsx --test src/tests/catalogue.test.ts",
+    "test:cors": "npm run build && node --test dist/tests/cors.test.js",
     "admin:create": "tsx src/scripts/createAdmin.ts"
   },
   "dependencies": {

@@ -16,11 +16,14 @@ import { getCatalogueSyncStatus } from "./services/catalogueSync";
 
 export function createApp() {
   const app = express();
-  const allowedOrigin = process.env.FRONTEND_URL || "http://localhost:5173";
+  const allowedOrigins = (process.env.FRONTEND_URL || "http://localhost:5173")
+    .split(",")
+    .map((origin) => origin.trim())
+    .filter(Boolean);
 
   app.disable("x-powered-by");
   app.use(helmet());
-  app.use(cors({ origin: allowedOrigin }));
+  app.use(cors({ origin: allowedOrigins }));
   app.use(express.json({ limit: "7mb" }));
   app.use(rateLimit({ windowMs: 15 * 60 * 1000, limit: 300, standardHeaders: true, legacyHeaders: false }));
 
