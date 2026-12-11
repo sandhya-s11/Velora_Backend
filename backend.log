@@ -1,0 +1,408 @@
+
+> velora-backend@1.0.0 dev
+> tsx watch src/index.ts
+
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+8:42:41 pm [tsx] change in ./src\utils\validate.ts Restarting...
+8:42:45 pm [tsx] change in ./src\models\Hamper.ts Restarting...
+8:42:49 pm [tsx] change in ./src\models\Hamper.ts Restarting...
+8:42:54 pm [tsx] change in ./src\services\pricingService.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+8:43:03 pm [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+8:43:30 pm [tsx] change in ./src\controllers\quotationController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+MongoDB Atlas connection disconnected.
+MongoDB Atlas connection established.
+9:07:07 am [tsx] change in ./src\routes\hamperRoutes.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+9:08:38 am [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+9:09:19 am [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+9:11:57 am [tsx] change in ./src\utils\validate.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+9:23:09 am [tsx] change in ./src\utils\validate.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+9:37:14 am [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+9:37:23 am [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+9:38:25 am [tsx] change in ./src\utils\validate.ts Restarting...
+9:38:39 am [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+AI service request failed (ECONNRESET).
+9:50:21 am [tsx] unlink in ./src\models\Quotation.ts Restarting...
+node:internal/modules/cjs/loader:1421
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module '../models/Quotation'
+Require stack:
+- d:\Velora\Velora\backend\src\config\db.ts
+- d:\Velora\Velora\backend\src\app.ts
+- d:\Velora\Velora\backend\src\index.ts
+    at node:internal/modules/cjs/loader:1421:15
+    at nextResolveSimple (d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:23:1010)
+    at d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:22:4512
+    at d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:22:2830
+    at resolveTsPaths (d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:23:762)
+    at d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:23:1203
+    at j._resolveFilename (file:///d:/Velora/Velora/backend/node_modules/tsx/dist/register-nyXW-TH3.mjs:2:18825)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at defaultResolve (node:internal/modules/cjs/loader:1094:31)
+    at nextStep (node:internal/modules/customization_hooks:189:26) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'd:\\Velora\\Velora\\backend\\src\\config\\db.ts',
+    'd:\\Velora\\Velora\\backend\\src\\app.ts',
+    'd:\\Velora\\Velora\\backend\\src\\index.ts'
+  ]
+}
+
+Node.js v24.11.1
+9:50:31 am [tsx] change in ./src\models\Quotation.ts Rerunning...
+9:50:43 am [tsx] change in ./src\utils\validate.ts Restarting...
+9:50:46 am [tsx] change in ./src\models\Quotation.ts Restarting...
+9:50:56 am [tsx] unlink in ./src\controllers\quotationController.ts Restarting...
+node:internal/modules/cjs/loader:1421
+  const err = new Error(message);
+              ^
+
+Error: Cannot find module '../controllers/quotationController'
+Require stack:
+- d:\Velora\Velora\backend\src\routes\quotationRoutes.ts
+- d:\Velora\Velora\backend\src\app.ts
+- d:\Velora\Velora\backend\src\index.ts
+    at node:internal/modules/cjs/loader:1421:15
+    at nextResolveSimple (d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:23:1010)
+    at d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:22:4512
+    at d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:22:2830
+    at resolveTsPaths (d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:23:762)
+    at d:\Velora\Velora\backend\node_modules\tsx\dist\register-B1c7OH6V.cjs:23:1203
+    at j._resolveFilename (file:///d:/Velora/Velora/backend/node_modules/tsx/dist/register-nyXW-TH3.mjs:2:18825)
+    at defaultResolveImpl (node:internal/modules/cjs/loader:1059:19)
+    at defaultResolve (node:internal/modules/cjs/loader:1094:31)
+    at nextStep (node:internal/modules/customization_hooks:189:26) {
+  code: 'MODULE_NOT_FOUND',
+  requireStack: [
+    'd:\\Velora\\Velora\\backend\\src\\routes\\quotationRoutes.ts',
+    'd:\\Velora\\Velora\\backend\\src\\app.ts',
+    'd:\\Velora\\Velora\\backend\\src\\index.ts'
+  ]
+}
+
+Node.js v24.11.1
+9:51:14 am [tsx] change in ./src\controllers\quotationController.ts Rerunning...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+9:51:27 am [tsx] change in ./src\routes\quotationRoutes.ts Restarting...
+9:51:33 am [tsx] change in ./src\app.ts Restarting...
+9:51:35 am [tsx] change in ./src\config\db.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+9:52:02 am [tsx] change in ./src\controllers\enquiryController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+9:55:45 am [tsx] change in ./src\models\Quotation.ts Restarting...
+MongoDB Atlas connection established.
+MongoDB Atlas connection disconnected.
+MongoDB Atlas collection initialization failed (MongoServerError). Check database-user permissions.
+9:57:48 am [tsx] change in ./src\controllers\enquiryController.ts Rerunning...
+MongoDB Atlas connection established.
+MongoDB Atlas connection disconnected.
+MongoDB Atlas collection initialization failed (MongoServerError). Check database-user permissions.
+10:04:35 am [tsx] change in ./src\config\db.ts Rerunning...
+MongoDB Atlas connection established.
+MongoDB initialization failed for collection quotations (MongoServerError, code 86).
+MongoDB Atlas connection disconnected.
+MongoDB Atlas collection initialization failed (MongoServerError). Check database-user permissions.
+MongoDB initialization failed for collection enquiries (MongoPoolClosedError, code unknown).
+MongoDB initialization failed for collection orders (MongoPoolClosedError, code unknown).
+10:07:10 am [tsx] change in ./src\models\Quotation.ts Rerunning...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+10:09:18 am [tsx] change in ./src\routes\quotationRoutes.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+10:11:18 am [tsx] change in ./src\controllers\quotationController.ts Restarting...
+10:11:26 am [tsx] change in ./src\controllers\quotationController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+10:29:04 am [tsx] change in ./src\models\User.ts Restarting...
+10:29:19 am [tsx] change in ./src\utils\validate.ts Restarting...
+10:29:27 am [tsx] change in ./src\controllers\authController.ts Restarting...
+10:29:30 am [tsx] change in ./src\routes\authRoutes.ts Restarting...
+10:29:42 am [tsx] change in ./src\models\Feedback.ts Restarting...
+10:29:45 am [tsx] change in ./src\controllers\feedbackController.ts Restarting...
+10:29:47 am [tsx] change in ./src\routes\feedbackRoutes.ts Restarting...
+10:29:52 am [tsx] change in ./src\models\Order.ts Restarting...
+10:29:59 am [tsx] change in ./src\controllers\orderController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+10:33:35 am [tsx] change in ./src\controllers\feedbackController.ts Restarting...
+10:33:37 am [tsx] change in ./src\controllers\orderController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+10:51:42 am [tsx] change in ./src\models\Order.ts Restarting...
+10:51:46 am [tsx] change in ./src\controllers\orderController.ts Restarting...
+10:51:52 am [tsx] change in ./src\controllers\orderController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+AI service request failed (ECONNRESET).
+11:11:33 am [tsx] change in ./src\config\db.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:12:24 am [tsx] change in ./src\controllers\quotationController.ts Restarting...
+MongoDB Atlas connection established.
+11:12:33 am [tsx] change in ./src\models\Product.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:13:44 am [tsx] change in ./src\controllers\quotationController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:14:31 am [tsx] change in ./src\models\AuditEvent.ts Restarting...
+11:14:35 am [tsx] change in ./src\models\AuditEvent.ts Restarting...
+11:14:41 am [tsx] change in ./src\controllers\quotationController.ts Restarting...
+11:14:41 am [tsx] change in ./src\routes\quotationRoutes.ts Restarting...
+MongoDB Atlas connection established.
+11:14:53 am [tsx] change in ./src\app.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:15:37 am [tsx] change in ./src\models\Order.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:16:19 am [tsx] change in ./src\controllers\adminBusinessController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:17:31 am [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:18:34 am [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:20:56 am [tsx] change in ./src\utils\adminValidate.ts Restarting...
+11:20:56 am [tsx] change in ./src\controllers\adminOperationsController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:23:20 am [tsx] change in ./src\app.ts Restarting...
+MongoDB Atlas connection established.
+11:23:35 am [tsx] change in ./src\models\Order.ts Restarting...
+11:23:35 am [tsx] change in ./src\controllers\adminOperationsController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:23:52 am [tsx] change in ./src\controllers\orderController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:24:39 am [tsx] change in ./src\controllers\orderController.ts Restarting...
+11:24:44 am [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+11:24:47 am [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+11:24:51 am [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:26:24 am [tsx] change in ./src\controllers\adminOperationsController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:29:39 am [tsx] change in ./src\utils\adminValidate.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:30:57 am [tsx] change in ./src\middleware\errorHandler.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:31:54 am [tsx] change in ./src\models\Quotation.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:33:55 am [tsx] change in ./src\utils\adminValidate.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+11:52:30 am [tsx] change in ./src\services\catalogue.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+12:04:27 pm [tsx] change in ./src\controllers\authController.ts Restarting...
+12:04:27 pm [tsx] change in ./src\controllers\adminBusinessController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+MongoDB Atlas connection disconnected.
+MongoDB Atlas connection established.
+MongoDB Atlas connection disconnected.
+MongoDB Atlas connection established.
+12:24:23 pm [tsx] change in ./src\services\catalogue.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+12:26:24 pm [tsx] change in ./src\controllers\catalogueController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+12:35:50 pm [tsx] change in ./src\services\aiService.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+12:37:30 pm [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+12:38:16 pm [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+12:38:37 pm [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+12:39:49 pm [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+Velora backend listening on port 4000.
+12:40:10 pm [tsx] change in ./src\index.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+12:41:16 pm [tsx] change in ./src\app.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+12:46:19 pm [tsx] change in ./src\services\aiService.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+12:50:45 pm [tsx] change in ./src\models\Product.ts Restarting...
+12:50:45 pm [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+12:51:16 pm [tsx] change in ./src\services\catalogueSync.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+12:51:28 pm [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+12:51:38 pm [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+12:53:47 pm [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+12:54:35 pm [tsx] change in ./src\middleware\errorHandler.ts Restarting...
+MongoDB Atlas connection established.
+12:54:45 pm [tsx] change in ./src\app.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+12:55:06 pm [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+12:56:44 pm [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+1:01:13 pm [tsx] change in ./src\index.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+1:04:46 pm [tsx] change in ./src\controllers\hamperController.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+1:05:01 pm [tsx] change in ./src\services\catalogueSync.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+1:07:50 pm [tsx] change in ./src\controllers\adminProductController.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (Error).
+Velora backend listening on port 4000.
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+AI catalogue synchronisation failed (Error).
+1:24:10 pm [tsx] change in ./src\services\aiService.ts Restarting...
+1:24:11 pm [tsx] change in ./src\services\catalogueSync.ts Restarting...
+MongoDB Atlas connection established.
+AI catalogue synchronisation failed (No active MongoDB products are available.).
+Velora backend listening on port 4000.
+AI catalogue synchronisation failed (No active MongoDB products are available.).
+AI catalogue synchronisation failed (No active MongoDB products are available.).
+AI catalogue synchronisation failed (No active MongoDB products are available.).
+AI catalogue synchronisation failed (No active MongoDB products are available.).
+AI catalogue synchronisation failed (No active MongoDB products are available.).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+AI catalogue synchronisation failed (network:ECONNREFUSED).
+
+d:\Velora\Velora\backend>
